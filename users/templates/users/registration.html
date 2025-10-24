@@ -26,8 +26,8 @@
                                 value="{% if form.last_name.value %} {{form.last_name.value}} {% endif %}"
                                 name="last_name"
                                 placeholder="Введите вашу фамилию" required>
-                                {% if form.first_name.errors %}
-                                <div class="alert alert-danger alert-distimissible fade show"> {{ form.first_name.errors }} </div>
+                                {% if form.last_name.errors %}
+                                <div class="alert alert-danger alert-distimissible fade show"> {{ form.last_name.errors }} </div>
                                 {% endif %}
                         </div>
                         <div class="col-md-6 mb-3">
