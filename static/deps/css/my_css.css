@@ -12,11 +12,11 @@ body {
 }
 
 .custom-shadow {
-  box-shadow: 5px 5px 25px 19px #000000;
+  box-shadow: 5px 5px 25px 19px #534430;
 }
 
 .product_id {
-  color: gray;
+  color: rgb(152, 13, 13);
   font-size: 15px;
 }
 

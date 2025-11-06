@@ -8,15 +8,15 @@ def index(request):
 
 
     context = {
-        'title': 'Home - Главная',
-        'content': 'Магазин мебели HOME',
+        'title': 'Crafted Aura - Главная',
+        'content': 'Украшения ручной работы Crafted Aura',
     }
 
     return render(request, 'main/index.html', context)
 
 def about(request):
     context = {
-        'title': 'Home - О нас',
+        'title': 'Crafted Aura - О нас',
         'content': "О нас",
         'text_on_page': "Текст о том какой этот магазин классный и какой хороший товар"
     }
