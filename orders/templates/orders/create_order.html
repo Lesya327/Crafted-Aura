@@ -92,6 +92,13 @@
                             </div>
                         </div>
                     </div>
+                    {% if messages %}
+                        <ul class="messages">
+                            {% for message in messages %}
+                            <li class="{{ message.error }}">{{ message }}</li>
+                            {% endfor %}
+                        </ul>
+                    {% endif %}
                     <button type="submit" class="btn btn-dark">Оформить заказ</button>
                 </form>
             </div>

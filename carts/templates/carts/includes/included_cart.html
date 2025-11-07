@@ -51,8 +51,12 @@
         <h4 class="float-left"><strong>{{ carts.total_price }} руб.</strong></h4>
     </div>
 </div>
-{% if carts and not orders%}
+{% if carts and not orders and user.is_authenticated %}
 <a class="btn btn-dark" href="{% url "orders:create_order" %}">
     Оформить заказ
+</a>
+{% else %}
+<a class="btn btn-dark" href="{% url 'user:registration' %}">
+    Зарегистрироваться, чтобы оформить заказ
 </a>
 {% endif %}
