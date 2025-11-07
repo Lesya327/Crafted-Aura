@@ -36,3 +36,20 @@ body {
   border-radius: 15px;
   font-size: 0.7rem;
 }
+
+h1 {
+  font-family:'Quicksand', serif; /* стильный шрифт для заголовка */
+  font-size: 3em; /* размер текста */
+  font-weight: 700; /* жирность, если нужно */
+  color: #5b360c; /* цвет, по желанию */
+  margin-bottom: 20px; /* отступ снизу */
+}
+
+/* Можно использовать для других элементов, например */
+.title {
+  font-family: 'Raleway', sans-serif;
+  font-size: 2.5em;
+  font-weight: 900;
+  color: #34495e;
+  text-align: center;
+}
