@@ -41,10 +41,10 @@
                             {% endif %}
                         </div>
                         <div class="col-md-6 mb-3">
-                            <label for="id_phone_number" class="form-label">Номер телефона*:</label>
+                            <label for="id_phone_number" class="form-label">Номер телефона для связи*:</label>
                             <input type="text" class="form-control" id="id_phone_number" name="phone_number"
                                 value="{% if form.phone_number.value %}{{ form.phone_number.value }}{% endif %}"
-                                placeholder="В формате: XXX-XXX-XX-XX"
+                                placeholder="В формате: XXX-XXX-XX-XX, допускаются только цифры"
                                 required>
                             {% if form.phone_number.errors %}
                                 <div class="alert alert-danger alert-dismissible fade show">{{form.phone_number.errors}}</div>
@@ -65,8 +65,7 @@
                             </div>
                         </div>
                         <div class="mb-3" id="deliveryAddressField">
-                            <label for="id_delivery_address" class="form-label">Адрес
-                                доставки*:</label>
+                            <label for="id_delivery_address" class="form-label">Адрес пункта выдачи или почтовый индекс*:</label>
                             <textarea class="form-control" id="id_delivery_address"
                                 value="{% if form.delivery_address.value %}{{ form.delivery_address.value }}{% endif %}"
                                 name="delivery_address" rows="2"></textarea>

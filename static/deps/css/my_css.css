@@ -38,10 +38,10 @@ body {
 }
 
 h1 {
-  font-family:'Quicksand', serif; /* стильный шрифт для заголовка */
+  font-family: 'Playfair Display', serif; /* стильный шрифт для заголовка */
   font-size: 3em; /* размер текста */
   font-weight: 700; /* жирность, если нужно */
-  color: #5b360c; /* цвет, по желанию */
+  color: #5c3104; /* цвет, по желанию */
   margin-bottom: 20px; /* отступ снизу */
 }
 
