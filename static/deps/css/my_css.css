@@ -54,3 +54,10 @@ h1 {
   text-align: center;
 }
 
+
+body {
+  font-family: 'Merriweather', serif;
+  font-size: 16px; /* или другой размер */
+  line-height: 1.6; /* комфортное межстрочное расстояние */
+  color: #451f07; /* цвет текста */
+}
