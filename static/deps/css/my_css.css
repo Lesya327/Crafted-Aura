@@ -16,7 +16,7 @@ body {
 }
 
 .product_id {
-  color: rgb(152, 13, 13);
+  color: rgb(84, 37, 8);
   font-size: 15px;
 }
 
@@ -28,7 +28,7 @@ body {
   padding: 5px 10px;
   border-radius: 3px;
   font-size: 1rem;
-  box-shadow: 2px 2px 15px 9px #000000;
+  box-shadow: 2px 2px 15px 9px #1f140d;
 }
 
 .badge-banner {
@@ -60,4 +60,18 @@ body {
   font-size: 16px; /* или другой размер */
   line-height: 1.6; /* комфортное межстрочное расстояние */
   color: #451f07; /* цвет текста */
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #e9e6e6;
+  font-weight: 200;
+  padding: 8px 12px;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+}
+
+.navbar a:hover {
+  background-color: #a67d40; /* или любой другой цвет */
+  color: #ffffff; /* ваш цвет */
 }

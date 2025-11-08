@@ -22,3 +22,17 @@ def about(request):
     }
 
     return render(request, 'main/about.html', context)
+
+def contacts(request):
+
+    context = {
+        'title': 'Crafted Aura - Контактная информация',
+    }
+    return render(request, 'main/contacts.html', context)
+
+def delivery(request):
+
+    context = {
+        'title': 'Crafted Aura - Доставка и оплата',
+    }
+    return render(request, 'main/delivery.html', context)
