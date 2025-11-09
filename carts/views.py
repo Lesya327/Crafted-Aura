@@ -99,10 +99,3 @@ def cart_remove(request):
 
     return JsonResponse(response_data)
 
-
-    # context = {
-    #     'title': 'Crafted Aura - Корзина',
-    #     'form': form,
-    #     'orders': True,
-    # }
-    # return render(request, 'carts/included_cart.html', context=context)
