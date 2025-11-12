@@ -12,11 +12,11 @@ body {
 }
 
 .custom-shadow {
-  box-shadow: 5px 5px 25px 19px #000000;
+  box-shadow: 5px 5px 25px 19px #534430;
 }
 
 .product_id {
-  color: gray;
+  color: rgb(84, 37, 8);
   font-size: 15px;
 }
 
@@ -28,11 +28,52 @@ body {
   padding: 5px 10px;
   border-radius: 3px;
   font-size: 1rem;
-  box-shadow: 2px 2px 15px 9px #000000;
+  box-shadow: 2px 2px 15px 9px #1f140d;
 }
 
 .badge-banner {
   top: 80%;
   border-radius: 15px;
   font-size: 0.7rem;
+}
+
+h1 {
+  font-family: 'Playfair Display', serif; /* стильный шрифт для заголовка */
+  font-size: 3em; /* размер текста */
+  font-weight: 700; /* жирность, если нужно */
+  color: #5c3104; /* цвет, по желанию */
+  margin-bottom: 20px; /* отступ снизу */
+}
+
+/* Можно использовать для других элементов, например */
+.title {
+  font-family: 'Raleway', sans-serif;
+  font-size: 2.5em;
+  font-weight: 900;
+  color: #34495e;
+  text-align: center;
+}
+
+
+body {
+  font-family: 'Merriweather', serif;
+  font-size: 16px; /* или другой размер */
+  line-height: 1.6; /* комфортное межстрочное расстояние */
+  color: #451f07; /* цвет текста */
+}
+
+
+
+.navbar a {
+  text-decoration: none;
+  color: #e9e6e6;
+  font-weight: 200;
+  padding: 8px 12px;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+}
+
+.navbar a:hover {
+  background-color: #a67d40; /* или любой другой цвет */
+  color: #ffffff; /* ваш цвет */
 }

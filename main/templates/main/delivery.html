@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% load static %}
+
+
+{% block css %}
+    <link rel="stylesheet" href="{% static "deps/css/my_footer_css.css" %}">
+{% endblock %}
+
+{% block modal_cart %}
+{% include "includes/cart_button.html" %}
+{% endblock modal_cart %}
+
+{% block content  %}
+
+<div class="row">
+    <div class="container mt-5">
+        <div class="row justify-content-center">
+            <div class=" bg-white p-4 mb-4 mx-2 rounded custom-shadow">
+                <h3 class="text-center mb-4">Доставка и оплата</h3>
+                <div class="container" id="cart-items-container">
+                    <p class="m-2">  <b>Мы осуществляем доставку через Почту России, Яндекс Доставку, СДЭК и Boxberry.</b>  
+                        При оформлении заказа укажите желаемый способ доставки и пункт выдачи, и мы с вами свяжемся для точного расчёта стоимости доставки.</p>
+                    <p class="m-2"><p class="m-2">Адрес самовывоза: <b>Самара, пр.Кирова, д.10</b></p></p>
+                    <p class="m-2">После заказа на сайте мы перезвоним вам для подтверждения заказа. 
+                        При выборе самовывоза возможна оплата наличными, в ином случае доступна оплата через СБП, Сбербанк и Т-банк. </p>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock  %}
+
+{% block footer %}
+<footer class="py-4 bg-dark">
+    <div class="container">
+        <p class="m-0 text-center text-white"></p>
+    </div>
+</footer>
+{% endblock %}
