@@ -17,8 +17,7 @@ def index(request):
 def about(request):
     context = {
         'title': 'Crafted Aura - О нас',
-        'content': "О нас",
-        'text_on_page': "Текст о том какой этот магазин классный и какой хороший товар"
+
     }
 
     return render(request, 'main/about.html', context)
